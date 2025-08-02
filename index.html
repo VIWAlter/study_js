@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кинотеатр "Экран"</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-top">
+            <h1 id="main-title">Кинотеатр "Экран"</h1>
+            <div class="theme-switcher">
+                <span>Тема:</span>
+                <button id="theme-toggle" class="btn btn-small">Тёмная</button>
+            </div>
+        </div>
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="#now-playing" class="nav-link">Сейчас в кино</a></li>
+                <li><a href="#soon" class="nav-link">Скоро на экранах</a></li>
+                <li><a href="#tickets" class="nav-link">Купить билеты</a></li>
+                <li><a href="#contacts" class="nav-link">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section id="now-playing" class="section">
+            <h2>Сейчас в кино</h2>
+            <div class="movie-cards">
+                <div class="movie-card">
+                    <img src="https://via.placeholder.com/300x450" alt="Постер фильма" class="movie-poster">
+                    <h3 class="movie-title">Интерстеллар</h3>
+                    <p class="movie-info">Фантастика, 169 мин, 12+</p>
+                    <div class="movie-sessions">
+                        <button class="btn btn-small session-btn">10:00</button>
+                        <button class="btn btn-small session-btn">14:30</button>
+                        <button class="btn btn-small session-btn">19:00</button>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://via.placeholder.com/300x450" alt="Постер фильма" class="movie-poster">
+                    <h3 class="movie-title">Крестный отец</h3>
+                    <p class="movie-info">Криминал, 175 мин, 16+</p>
+                    <div class="movie-sessions">
+                        <button class="btn btn-small session-btn">11:15</button>
+                        <button class="btn btn-small session-btn">16:45</button>
+                        <button class="btn btn-small session-btn">21:00</button>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://via.placeholder.com/300x450" alt="Постер фильма" class="movie-poster">
+                    <h3 class="movie-title">Форрест Гамп</h3>
+                    <p class="movie-info">Драма, 142 мин, 12+</p>
+                    <div class="movie-sessions">
+                        <button class="btn btn-small session-btn">09:30</button>
+                        <button class="btn btn-small session-btn">13:15</button>
+                        <button class="btn btn-small session-btn">18:00</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="soon" class="section">
+            <h2>Скоро на экранах</h2>
+            <div class="soon-container">
+                <div class="soon-movie">
+                    <img src="https://via.placeholder.com/200x300" alt="Постер" class="soon-poster">
+                    <div class="soon-info">
+                        <h3>Дюна: Часть вторая</h3>
+                        <p class="release-date">Дата выхода: 15 марта 2024</p>
+                        <button class="btn btn-small" id="remind-btn">Напомнить</button>
+                    </div>
+                </div>
+                <div class="soon-movie">
+                    <img src="https://via.placeholder.com/200x300" alt="Постер" class="soon-poster">
+                    <div class="soon-info">
+                        <h3>Оппенгеймер</h3>
+                        <p class="release-date">Дата выхода: 22 марта 2024</p>
+                        <button class="btn btn-small" id="remind-btn2">Напомнить</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tickets" class="section">
+            <h2>Купить билеты</h2>
+            <form id="ticket-form" class="form">
+                <div class="form-group">
+                    <label for="movie-select">Фильм:</label>
+                    <select id="movie-select" class="input">
+                        <option value="">-- Выберите фильм --</option>
+                        <option value="interstellar">Интерстеллар</option>
+                        <option value="godfather">Крестный отец</option>
+                        <option value="forrest">Форрест Гамп</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="session">Сеанс:</label>
+                    <select id="session" class="input" disabled>
+                        <option value="">-- Сначала выберите фильм --</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="name">Ваше имя:</label>
+                    <input type="text" id="name" class="input" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" class="input" required>
+                </div>
+                <div class="form-group">
+                    <label for="tickets-count">Количество билетов:</label>
+                    <input type="number" id="tickets-count" class="input" min="1" max="10" value="1">
+                </div>
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="subscribe"> Подписаться на новости
+                    </label>
+                </div>
+                <button type="submit" class="btn btn-large">Купить билеты</button>
+            </form>
+        </section>
+
+        <section id="contacts" class="section">
+            <h2>Контакты</h2>
+            <div class="contacts-container">
+                <div class="contact-info">
+                    <h3>Кинотеатр "Экран"</h3>
+                    <p>Адрес: г. Киноград, ул. Премьерная, 7</p>
+                    <p>Телефон: +7 (123) 456-78-90</p>
+                    <p>Email: info@ekran-cinema.ru</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">VK</a>
+                        <a href="#" class="social-link">Telegram</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <img src="https://via.placeholder.com/500x300" alt="Карта" class="map">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Кинотеатр "Экран". Все права защищены.</p>
+        <div class="footer-links">
+            <a href="#" class="footer-link">Правила посещения</a>
+            <a href="#" class="footer-link">Политика конфиденциальности</a>
+        </div>
+    </footer>
+
+</body>
+</html>
